@@ -60,7 +60,7 @@ optimization, low-complexity filtering, structural/amphipathic analysis) and
 has the best predicted safety score of the top candidates. This is a
 methodological convergence result, not a synthesis recommendation.
 
-## Known limitations (kept here, not buried)
+## Known limitations
 
 - The RF activity oracle substantially functions as a charge/pI detector
   (within-negative-class r≈0.44 charge, r≈0.39 pI). The Swiss-Prot
