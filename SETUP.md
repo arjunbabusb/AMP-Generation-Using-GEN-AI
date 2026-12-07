@@ -66,14 +66,3 @@ git branch -M main
 git push -u origin main
 ```
 
-## Before you make it public
-
-- [ ] Confirm with Dr. Aswathy U / Dr. Nidhin S / Accubits that public
-      release is fine.
-- [ ] Resolve the APD6/dbAMP3 redistribution-terms checklist item in
-      `DATA_SOURCES.md` before adding anything to `data/raw/`.
-- [ ] Decide whether `module14b_parse_clusters.py` should move to `archive/`
-      alongside its superseded status, per the note above.
-- [ ] Skim every script for hardcoded local paths (`C:\Users\arjun\...`,
-      `/content/drive/...`) — these won't break anything but are a minor
-      tell that the repo wasn't cleaned up before publishing.
