@@ -15,16 +15,9 @@ bulk contents are freely redistributable.
 | Swiss-Prot | Hard-negative fragments for `amp_classifier_v5` | UniProt/Swiss-Prot data is available under CC BY 4.0 — check current UniProt terms for bulk redistribution specifics. |
 | HemoPI-1 (main + validation) | Hemolysis classifier training | Check HemoPI/CAMP authors' current terms before redistributing raw sequence files. |
 
-**Recommendation:** if you're not fully sure a dataset's raw sequences are
-clear to redistribute, keep `data/raw/` out of the public repo (add it to
-`.gitignore`) and instead document in this file exactly how to re-fetch each
-source, so the pipeline is reproducible without you having redistributed
-someone else's database.
 
 ## Models trained on this data
 
 Classifiers and generative models in `models/` were trained on the merged,
 cleaned dataset described above. Model weights inherit no additional license
-restrictions beyond what's noted here, but if a source database's terms
-prohibit derivative redistribution, that applies to the trained weights too
-— re-check before publishing `models/` alongside `data/raw/`.
+restrictions beyond what's noted here.
